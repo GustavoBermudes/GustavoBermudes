@@ -1,11 +1,13 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=e6e6e6&height=120&section=header" />
 
+
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&color=e6e6e6&size=28&center=true&vCenter=true&width=1000&height=100&duration=3500&pause=1500&repeat=true&lines=HELLO,+My+name+is+Gustavo+Bermudes.;Feel+free+to+ask+me+for+help!+%3A);Ol%C3%A1,+me+chamo+Gustavo.;Fique+%C3%A0+vontade+para+me+pedir+ajuda!+%3A)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&color=e6e6e6&size=28&center=true&vCenter=true&width=1000&height=100&duration=3500&pause=1500&repeat=true&lines=HELLO,+My+name+is+Gustavo+Bermudes.;Feel+free+to+ask+me+for+help!+%3A%29;Ol%C3%A1,+me+chamo+Gustavo.;Fique+%C3%A0+vontade+para+me+pedir+ajuda!+%3A%29)](https://git.io/typing-svg)
 
 </div>
+
 
 <br/>
 
