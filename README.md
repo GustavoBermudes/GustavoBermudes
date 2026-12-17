@@ -3,16 +3,24 @@
 
 <div align="center">
 
-[![Gustavo's Activity Graph](https://gitshine.com/graph?username=GustavoBermudes&bg_color=0d1117&color=e6e6e6&line=e6e6e6&point=ffffff&area=true&hide_border=true)](https://github.com/GustavoBermudes)
+# HELLO, My name is Gustavo Bermudes.
+
+### Feel free to ask me for help! :)
+
+# Olá, me chamo Gustavo.
+
+### Fique à vontade para me pedir ajuda!! :)
+
+<br/>
 
 </div>
-<br/>
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=GustavoBermudes&bg_color=0d1117&color=e6e6e6&line=e6e6e6&point=ffffff&area=true&hide_border=true" />
+<img width="95%" src="https://gitshine.com/graph?username=GustavoBermudes&bg_color=0d1117&color=e6e6e6&line=e6e6e6&point=ffffff&area=true&hide_border=true" />
 
 </div>
+
 <br/>
 
 <div align="center">
