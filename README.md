@@ -11,10 +11,9 @@
 
 <div align="center">
 
-[![Gustavo's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=GustavoBermudes&bg_color=0d1117&color=e6e6e6&line=bdbdbd&point=e6e6e6&area=true&area_color=bdbdbd&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=GustavoBermudes&bg_color=0d1117&color=e6e6e6&line=e6e6e6&point=ffffff&area=true&hide_border=true" />
 
 </div>
-
 <br/>
 
 <div align="center">
