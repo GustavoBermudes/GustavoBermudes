@@ -3,10 +3,9 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=e6e6e6&size=30&center=true&vCenter=true&width=1000&lines=HELLO,+My+name+is+Gustavo+Bermudes.;Feel+free+to+ask+me+for+help!+%3A%29)](https://git.io/typing-svg)
+[![Gustavo's Activity Graph](https://gitshine.com/graph?username=GustavoBermudes&bg_color=0d1117&color=e6e6e6&line=e6e6e6&point=ffffff&area=true&hide_border=true)](https://github.com/GustavoBermudes)
 
 </div>
-
 <br/>
 
 <div align="center">
